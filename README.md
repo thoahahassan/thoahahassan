@@ -11,7 +11,7 @@ thoaha@sec:~$ cat profile.txt
 role      : Security Engineer
 base      : Malé, Maldives
 defend    : cloud security · network security · SOC operations
-attack    : recon → foothold → privesc → root (HTB / CTF labs)
+attack    : recon → foothold → privesc → root 
 exploring : AI/LLM tooling for security workflows
 
 thoaha@sec:~$ ls ~/arsenal
