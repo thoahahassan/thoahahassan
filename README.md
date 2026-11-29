@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:0d1117,100:0b3d0b&height=220&text=THOAHA%20HASSAN&fontSize=56&fontColor=9fef00&fontAlignY=42&animation=twinkling&stroke=9fef00&strokeWidth=1&desc=%3E_%20security%20engineer&descSize=20&descAlignY=65&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0d1117&height=170&text=THOAHA%20HASSAN&fontSize=54&fontColor=9fef00&fontAlignY=42&animation=twinkling&desc=%3E_%20security%20engineer%20%7C%20mal%C3%A9%2C%20maldives&descSize=18&descAlignY=72&section=header" />
 </p>
 
 <p align="center">
@@ -31,6 +31,5 @@ splunk  elk  wazuh  prowler  scoutsuite
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b3d0b,40:0d1117,100:000000&height=120&section=footer&stroke=9fef00&strokeWidth=1" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:000000&height=60&text=thoaha%40sec%3A~%24%20exit&fontSize=16&fontColor=9fef00&fontAlignY=55&section=footer" />
 </p>
-
