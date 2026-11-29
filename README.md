@@ -1,25 +1,18 @@
-## Hi, I'm Thoaha Hassan
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:9fef00&height=140&section=header&text=Thoaha%20Hassan&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=fadeIn" />
+</p>
 
-Security Engineer based in Malé, Maldives.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=9FEF00&center=true&vCenter=true&width=500&lines=Security+Engineer;Mal%C3%A9%2C+Maldives" />
+</p>
 
-I work in cloud and network security, with day-to-day responsibility for SOC operations: monitoring, detection and incident response. Outside of work, I practice offensive security on Hack The Box and CTF-style labs.
+<p align="center">
+  <a href="https://thoaha.com">thoaha.com</a> ·
+  <a href="https://linkedin.com/in/thoahahassan">LinkedIn</a> ·
+  <a href="https://app.hackthebox.com/users/2178514">Hack The Box</a> ·
+  <a href="mailto:me@thoaha.com">me@thoaha.com</a>
+</p>
 
-**Focus areas**
-- Cloud security: IAM, workload isolation, configuration hardening
-- Network security: perimeter defense, segmentation, traffic analysis
-- SOC operations: monitoring, detection, incident response
-- Offensive practice: recon, exploitation, privilege escalation
-
-**Tools**
-- Offensive: Nmap, Burp Suite, Metasploit, Wireshark, John the Ripper, Hydra, Gobuster, SQLmap, BloodHound
-- SIEM: Splunk, Elastic (ELK), Wazuh
-- Cloud: AWS IAM, Prowler, ScoutSuite
-- Scripting: Python, Bash, PowerShell
-
-**Currently exploring:** AI/LLM tooling for security workflows
-
-**Contact**
-- Website: [thoaha.com](https://thoaha.com)
-- LinkedIn: [thoahahassan](https://linkedin.com/in/thoahahassan)
-- Hack The Box: [profile](https://app.hackthebox.com/users/2178514)
-- Email: me@thoaha.com
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9fef00,100:0d1117&height=80&section=footer" />
+</p>
