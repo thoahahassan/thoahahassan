@@ -11,12 +11,7 @@ thoaha@sec:~$ cat profile.txt
 role      : Security Engineer
 base      : Malé, Maldives
 defend    : cloud security · network security · SOC operations
-attack    : recon → foothold → privesc → root 
-exploring : AI/LLM tooling for security workflows
 
-thoaha@sec:~$ ls ~/arsenal
-nmap  burpsuite  metasploit  wireshark  bloodhound  sqlmap  gobuster  hydra
-splunk  elk  wazuh  prowler  scoutsuite
 ```
 
 <p align="center">
